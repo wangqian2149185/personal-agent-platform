@@ -176,6 +176,7 @@ npm run build                   # 修改前端或服务端后重新构建
 | [配置参考](docs/CONFIGURATION.md) | 全部环境变量与默认值 |
 | [部署](deploy/README.md) | 三层镜像、Docker Compose、多机、版本兼容、数据卷 |
 | [架构与安全边界](docs/ARCHITECTURE.md) | 两个 origin、会话与 CSRF、执行模型、token 边界 |
+| [交互式架构图](docs/architecture-atlas.html) | 七页中英文架构图，指向方块或箭头即可看到对应的文件路径与源码（`b9a02aa` 的快照）；下载后用浏览器打开 |
 | [运行手册](docs/RUNBOOK.md) | 部署后的启停、健康检查、凭据、故障处理 |
 | [开发与测试](docs/DEVELOPMENT.md) | 本地开发、测试分层、验收要求 |
 | [沙箱能力清单](docs/SANDBOX-CAPABILITIES.md) | 固定沙箱镜像的接口与原生界面 |
